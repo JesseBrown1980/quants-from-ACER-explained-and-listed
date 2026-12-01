@@ -16,6 +16,14 @@ The bus miner’s source contract scans bounded recent tails of inbox and outbox
 
 No reviewed, privacy-safe candidate sidecar or owner promotion receipt was available in the checked repository/worktree during this publication pass. The materials explain the learning path but do not publish frequency-ranked operational terms as approved learned vocabulary. Raw bus corpus and sample envelope IDs remain out of the public repository. A publishable vocabulary table needs an owner-approved token/domain/count-window export and promotion status, with message bodies and identifiers removed.
 
+## PID office and registration district
+
+The registration district confirms the identities in [tuple-engines.hbp](../data/tuple-engines.hbp). Its canonical office records assign PROF-GNN-EDGELEVEL PID 401615a599cecc50 (Hilbert 916) as the GNN owner-prof; gnn-edge-mining, gnn-forward-genius, and gnn-reverse-gain are supervisor PIDs 9ea9b7fe220b81ce (1044), 0180da648922edb6 (1045), and 04f694deccace339 (1046). These are distinct registered system entities for the three GNN responsibilities.
+
+The same district registers omniquant_engine_4_quants_fused (1e5636d312526153, Hilbert 1109), omniquant_engine_deeper_4_substructures (e9f43f42e5536548, 1110), and triple_quant_3d_spherical (2f9e6dc805e54174, 1193) as supervisors. PROF-MCP is the owner-prof PID 406022553b5b10bf (1384). The cross-host ability-method catalog separately registers asolaria-web (18d329907a3073c1, 1239), github-mediator (ad79e9c827585848, 992), behcs-bus (0792006975b75841, 1328), and relay-envelope-hbp (d885fef8b60c3ba4, 1498). The method catalog marks itself E0_REGISTERED_NOT_FIRED: those method PIDs establish registration and ownership scope, not that every method fired in this session or binds to a particular internal plane.
+
+Registration source pointers: District B PID registration records dated 2026-05-29 provide the GNN and quant supervisor HBP/HBI quintets; office records dated 2026-06-09 provide PROF-MCP; ACER-CROSS-HOST-COMMS-CATALOG-2026-06-21.hbp provides the external ability-method PIDs. The office roster independently lists the same canonical GNN supervisor names and PIDs.
+
 ## Specific missing receipts
 
 | Item | Current status | Evidence needed to close it |

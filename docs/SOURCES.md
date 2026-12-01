@@ -29,6 +29,7 @@ Public GitHub links point to named owners and source paths. Local absolute paths
 | S23 | Included [`models/*.pt`](../models/) | Byte-for-byte checkpoint copies from S07, independently hashed in `checkpoints.hbp` |
 | S24 | Live read-only host8 `/feed.hbp` and `/fischer-converters.hbp` via Asolaria on-metal MCP, 2026-12-01 | Host8 GNN readiness, parity/retirement gates, and converter descriptor states; summarized in `data/tuple-engines.hbp` and `docs/09-live-status-and-gaps.md` |
 | S25 | Session-visible MCP tool definitions for fabric, on-metal, web, and GitHub | Server grouping and exposed tool names; not a per-tool internal-plane adapter mapping |
+| S26 | PID office canonical registration records and District B basename/quintet index (2026-05-29); PROF-MCP office record (2026-06-09); cross-host method catalog (2026-06-21) | PID, Hilbert, layer, status, and source-pointer identities for registered GNN/quant supervisors and MCP-related capability methods |
 | S24 | Live read-only host8 `/feed.hbp` and `/fischer-converters.hbp` via Asolaria on-metal MCP, 2026-12-01 | Host8 GNN readiness, parity/retirement gates, and converter descriptor states; summarized in `data/tuple-engines.hbp` and `docs/09-live-status-and-gaps.md` |
 | S25 | Session-visible MCP tool definitions for fabric, on-metal, web, and GitHub | Server grouping and exposed tool names; not a per-tool internal-plane adapter mapping |
 
