@@ -45,11 +45,23 @@ Each row is an implementation-level interface description from `packages/revolve
 
 ## External MCP servers
 
+The session-visible tool names and their server groupings are inventoried in [`tuple-engines.hbp`](../data/tuple-engines.hbp).
+That inventory stops at the MCP surface: an exposed tool does not establish that its adapter dispatches to a particular
+internal plane. The exact per-tool-to-plane registration remains `UNVERIFIED` pending owner adapter receipts.
+
+The session-visible tool names and their server groupings are inventoried in [`tuple-engines.hbp`](../data/tuple-engines.hbp).
+That inventory deliberately stops at the MCP surface: an exposed tool is not evidence that its adapter dispatches to a
+particular internal plane. The exact per-tool-to-plane registration remains `UNVERIFIED` pending owner adapter receipts.
+
 The actual MCP layer is a tool-definition and transport layer around capabilities. The Asolaria session has distinct fabric, on-metal, web, GitHub and other connected servers. Fabric tools provide council, supervisor roster and tuple/HBP views; on-metal tools provide bounded read paths and host/kernel probes; web tools render or inspect web surfaces. The external MCP client sends a structured tool call; the selected server returns a result. If the adapter carries an Asolaria event onward, it can translate that event into the HBP/BPI tuple path above.
 
 To bind a particular live MCP tool name to an internal plane, record the adapter mapping at that tool's owner. The current read-only host8 `fischer-converters` surface identifies converter descriptors for score gate, stub-room call, BEHCS translate, Hookwall classify and GNN edge score. It explicitly reports `fire=0`, `process_launch=0`; translator, classifier and score routes are gated descriptors. Therefore the descriptor list documents tuple-compatible intended consumers and routing, not proof those actions were executed in this session.
 
 ## Why the engines are useful together
+
+The live host8 readout and current gate limits are recorded separately in [live status and gaps](09-live-status-and-gaps.md).
+
+The live host8 readout and current gate limits are recorded separately in [live status and gaps](09-live-status-and-gaps.md).
 
 Quant produces compact feature views; SHA identifies bytes; HBI/IDX locates an object; PID and port tuples route it; GNN/MTP/watcher planes add candidate observations; Hookwall, GLSM and Fischer enforce decision gates; WhiteRoom/GULP/GC manage review and retained state. Those operations can all refer to the same source/tuple digests while carrying different payloads. An `authority_quant` bit vector is context, a SHA digest is integrity identity, a PID is an address, and a model score is an observation. None substitutes for the others.
 

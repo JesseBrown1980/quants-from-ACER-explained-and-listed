@@ -1,5 +1,15 @@
 # GNNs, reverse gain, FNNs, and trained checkpoints
 
+Current runtime status: the separate host8 GNN dispatch bridge’s 2026-12-01 read-only HBP status reported `gnn_ready=0`,
+no ingested frame, and no score; parity was unproven and the legacy Node bridge was not retired. This snapshot does not
+erase the nine included checkpoints or historical service documentation; this host8 surface did not demonstrate live
+inference. See [live status and gaps](09-live-status-and-gaps.md).
+
+Current runtime status: the separate host8 GNN dispatch bridge’s 2026-12-01 read-only HBP status reported `gnn_ready=0`,
+no ingested frame, and no score; parity was unproven and the legacy Node bridge was not retired. This snapshot does not
+erase the nine included checkpoints or historical service documentation; this host8 surface did not demonstrate live
+inference. See [live status and gaps](09-live-status-and-gaps.md).
+
 The machinery includes both trained neural checkpoints and deterministic in-process graph signals. They are connected, but a “GNN score” does not identify one model or one execution path.
 
 ## Eight score signals

@@ -24,6 +24,12 @@ The runtime corpus file is intentionally local (`data/behcs/inbox.ndjson`, `outb
 
 ## How words, glyphs and tuples meet
 
+Publication status (2026-12-01): the mechanism is source-inspected, but this checkout contains no reviewed safe candidate
+sidecar or owner promotion receipt. This guide explains usage-derived vocabulary without inventing a ranked list of words.
+
+Publication status (2026-12-01): the mechanism is source-inspected, but this checkout contains no reviewed safe candidate
+sidecar or owner promotion receipt. This guide explains usage-derived vocabulary without inventing a ranked list of words.
+
 Operational envelope terms (`verb`, `type`) describe actions and event kinds. Supervisor vocabulary maps those terms to domains. The council chooses matching supervisors. HBP tuple rows carry the selected verb/type and routing/evidence fields. The 1,024-symbol codebook can then represent the characters/symbol IDs in a framed payload, while HBI/PID/60D fields address the record and its destination. The learned vocabulary changes matching/routing; the codebook maps symbol IDs; they are different layers.
 
 | Layer | Learns from | Stored form | Changes |

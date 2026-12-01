@@ -27,5 +27,9 @@ Public GitHub links point to named owners and source paths. Local absolute paths
 | S21 | Live read-only host8 `fischer-converters.hbp`, retrieved during this session | Converter descriptors and their explicit gated/no-fire status |
 | S22 | Included [`alphabet-1024.json`](../alphabet-1024.json), copied from local `C:/Users/acer/asolaria-public-stage/alphabet-1024.json` | Full ordered codebook artifact; SHA-256 recorded in the alphabet guide |
 | S23 | Included [`models/*.pt`](../models/) | Byte-for-byte checkpoint copies from S07, independently hashed in `checkpoints.hbp` |
+| S24 | Live read-only host8 `/feed.hbp` and `/fischer-converters.hbp` via Asolaria on-metal MCP, 2026-12-01 | Host8 GNN readiness, parity/retirement gates, and converter descriptor states; summarized in `data/tuple-engines.hbp` and `docs/09-live-status-and-gaps.md` |
+| S25 | Session-visible MCP tool definitions for fabric, on-metal, web, and GitHub | Server grouping and exposed tool names; not a per-tool internal-plane adapter mapping |
+| S24 | Live read-only host8 `/feed.hbp` and `/fischer-converters.hbp` via Asolaria on-metal MCP, 2026-12-01 | Host8 GNN readiness, parity/retirement gates, and converter descriptor states; summarized in `data/tuple-engines.hbp` and `docs/09-live-status-and-gaps.md` |
+| S25 | Session-visible MCP tool definitions for fabric, on-metal, web, and GitHub | Server grouping and exposed tool names; not a per-tool internal-plane adapter mapping |
 
 The 28 stable IDs, owner pointers and regime labels are in [`quant-registry.hbp`](../data/quant-registry.hbp). Full byte lengths and SHA-256 values for each public checkpoint blob are in [`checkpoints.hbp`](../data/checkpoints.hbp).

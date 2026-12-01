@@ -1,0 +1,36 @@
+TUPLEENGINESv1|date=2026-12-01|scope=public-safe-readout|json=0
+LAYER|id=EXTERNAL_MCP|meaning=protocol tool surface|binding=server/tool-name-to-owner-adapter|authority=structured-call-only
+LAYER|id=ASOLARIA_SERVICE|meaning=service reachable through MCP adapter|binding=record-adapter-owner-and-frame|authority=service-contract
+LAYER|id=REVOLVER_PLANE|meaning=in-process tuple consumer/producer|binding=bus.register+emit|authority=plane-handler
+LAYER|id=HOST8_DESCRIPTOR|meaning=read-only converter/function descriptor|binding=fischer-converters.hbp|authority=fire-gated
+PLANE|id=BUS|frame=plane_id,kind,tuple|out=HBPv1-audit+handler-result|role=PID-dispatch+audit
+PLANE|id=QUANT|frame=envelope,mode|modes=triple/polar/turbo/jl|out=BPI:QNT|role=compact-feature-view
+PLANE|id=TUPLE|frame=port_port,payload_sha16|out=BPI:TPL|role=outer-inner-port-routing
+PLANE|id=HYPERBEHCS|frame=room_id,Brown-Hilbert-PID,lane,rotation_epoch,fingerprint|out=BPI:HBI+quant-views+evidence+authority|role=room-ingest
+PLANE|id=INDEXER|frame=key,payload|out=BPI:IDX|role=referential-lookup
+PLANE|id=SHA|frame=declared-bytes+scope|out=digest-receipt|role=integrity-identity
+PLANE|id=CRYPTO|frame=payload,signer|out=sign/verify-receipt|role=authenticity-gate
+PLANE|id=GNN-EDGE|frame=source,destination,edge,envelope-context|out=edge-score|role=candidate-ranking
+PLANE|id=FORWARD-GENIUS|frame=candidate-envs,options|out=ranked-paths+confidence|role=forward-path-ranking
+PLANE|id=REVERSE-GAIN|frame=candidate-envelope,signals|out=reverse-score+sign-observation|role=reverse/error-observation
+PLANE|id=GLSM|frame=prior-state,edge,path,reverse-signals|out=state-transition|role=mistake/convergence-state
+PLANE|id=MTP|frame=prompt/options-or-spherical-codes/options|out=observer-token+quant-summary|role=geometric-observation
+PLANE|id=WATCHER|frame=candidate,evidence-state|out=consistency-observation|role=hold/release-input
+PLANE|id=WHITE-ROOM|frame=reviewed-candidate,source,model-watch-state|out=review/retention-outcome|role=reviewed-learning-boundary
+PLANE|id=GULP-GC|frame=room,batch,retention-parameters|out=aggregate/compact/retain/collect|role=bounded-lifecycle
+PLANE|id=MINT-PID|frame=entity,salt,room-index|out=PID|role=address-identity
+PLANE|id=HRM-YOOL-REFLEX|frame=prompt/tuple/options,prior-context|out=local-plan/carry/reflex|role=local-control
+MCP|surface=asolaria_fabric|tools=council_query,supervisors_hbp,hbp_any|relation=service+HBP-read-adapter|runtime=tool-exposed
+MCP|surface=asolaria_os_on_metal|tools=host8_read,hermes_hbp_read,find_files,recall_search|relation=bounded-read-adapter|runtime=tool-exposed
+MCP|surface=asolaria_web|tools=web_inspect,browser_task,screenshot|relation=web-observation-adapter|runtime=tool-exposed
+MCP|surface=github|tools=get_file_contents,push_files,create_or_update_file|relation=repository-adapter|runtime=tool-exposed
+CONVERTER|id=fischer-score-gate|status=EXISTS-WIRE|tuple=score+gate-context|requires=Hookwall+GNN+SHA16|fire=0|process_launch=0
+CONVERTER|id=stub-room-call|status=EXISTS-WIRE|tuple=HBP-function-descriptor|requires=Hookwall+GNN+SHA16|fire=0|process_launch=0
+CONVERTER|id=behcs-translate|status=GATED|tuple=source-glyph+target-edition|measured_rung=256-1024|fire=0|process_launch=0
+CONVERTER|id=hookwall-classify|status=GATED|tuple=edge+verb|requires=Hookwall|fire=0|process_launch=0
+CONVERTER|id=gnn-edge-score|status=GATED|tuple=watched-edge|requires=GNN|fire=0|process_launch=0
+LIVE|surface=host8|runtime=rust-std|version=0.2.0-phase3-scaffold|gnn_ready=0|frame_ingested=0|score_q=0|dispatch=0|parity_proven=0|legacy_node_retired=0|status=MEASURED_2026-12-01
+LIMIT|claim=tool-to-individual-plane-adapter-mapping|status=UNVERIFIED|reason=per-tool-adapter-source-mapping-not-in-exposed-readouts
+LIMIT|claim=all-enumerated-planes-live|status=UNVERIFIED|reason=plane-enumeration-is-not-runtime-activation-receipt
+LIMIT|claim=external_model_calls|status=separate-ledger|reason=not-inferred-from-internal-plane-execution
+TUPLEENGINESFTR|json=0

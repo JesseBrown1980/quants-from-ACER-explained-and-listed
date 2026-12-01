@@ -17,6 +17,10 @@ The system composes **representation → local quant views → addressing → ob
 | [Checkpoint inventory](data/checkpoints.hbp) | Actual checkpoint byte lengths and SHA-256 identities |
 | [Alphabet and usage vocabulary guide](docs/07-alphabets-and-usage-words.md) | The fixed 1,024-glyph codebook and the distinct usage-derived operational vocabulary |
 | [Tuple-compatible MCP/plane engines](docs/08-mcp-engines.md) | BPI/HBP tuple consumers, producers, and tool-engine boundaries |
+| [Live status and remaining gaps](docs/09-live-status-and-gaps.md) | Current HBP host8 readout, publication state, and specific evidence gaps |
+| [Tuple-engine registry](data/tuple-engines.hbp) | Compact engine, tuple, MCP surface, and authority map |
+| [Live status and remaining gaps](docs/09-live-status-and-gaps.md) | Current HBP host8 readout, publication state, and specific evidence gaps |
+| [Tuple-engine registry](data/tuple-engines.hbp) | Compact engine, tuple, MCP surface, and authority map |
 | [`alphabet-1024.json`](alphabet-1024.json) | Included ordered 1,024-symbol glyph-to-ID codebook |
 | [`models/`](models/) | Included trained GNN/FNN checkpoint weights |
 
