@@ -1,0 +1,11 @@
+CHECKPOINTS|count=9|branch=main|registry_scope=published-model-repository|json=0
+CHECKPOINT|name=baseline_model.pt|bytes=55599|sha256=a09993369d31ca73345914812e5226b513f5fb9092f43e487a2eafc8c3b621f5|source_repo=JesseBrown1980/Asolaria-fnns-trained-and-reverse-gnns-many|json=0
+CHECKPOINT|name=contrastive_model_run2.pt|bytes=99073|sha256=048764063f6711be5f501f5f65155dc8d017c1106d99aecf2580ded2906ebe72|source_repo=JesseBrown1980/Asolaria-fnns-trained-and-reverse-gnns-many|json=0
+CHECKPOINT|name=contrastive_model_run3.pt|bytes=99073|sha256=d371dbbf97ecee87846a87a1a57492e3c03d97168a9b5f5cfcc1fee411488eef|source_repo=JesseBrown1980/Asolaria-fnns-trained-and-reverse-gnns-many|json=0
+CHECKPOINT|name=contrastive_model.pt|bytes=99073|sha256=d371dbbf97ecee87846a87a1a57492e3c03d97168a9b5f5cfcc1fee411488eef|source_repo=JesseBrown1980/Asolaria-fnns-trained-and-reverse-gnns-many|json=0
+CHECKPOINT|name=gslgnn_w9_3_seq47_v2.pt|bytes=120495|sha256=9e50723b10c9de5c27baa5bc9386340bf72f76bcae2877064a47e4627a86602c|source_repo=JesseBrown1980/Asolaria-fnns-trained-and-reverse-gnns-many|json=0
+CHECKPOINT|name=gslgnn_w9_3_seq47.pt|bytes=120356|sha256=6f82384ff2e313b1f34b48cca5c1c2bb3a8f9391bba54db7afbb36c5fda91ad5|source_repo=JesseBrown1980/Asolaria-fnns-trained-and-reverse-gnns-many|json=0
+CHECKPOINT|name=prototype_model_run2.pt|bytes=73793|sha256=f9817037b888759ab8b1d1ff8d41b4aa4d3b0e790b70a5a73d659545527073b8|source_repo=JesseBrown1980/Asolaria-fnns-trained-and-reverse-gnns-many|json=0
+CHECKPOINT|name=prototype_model_run3.pt|bytes=73793|sha256=b4df990138ae215bbdda7c1fcf4902bc0a8cb72d9b7d8944eb965d0fc737dd22|source_repo=JesseBrown1980/Asolaria-fnns-trained-and-reverse-gnns-many|json=0
+CHECKPOINT|name=prototype_model.pt|bytes=73793|sha256=b4df990138ae215bbdda7c1fcf4902bc0a8cb72d9b7d8944eb965d0fc737dd22|source_repo=JesseBrown1980/Asolaria-fnns-trained-and-reverse-gnns-many|json=0
+CHECKPOINTSFTR|json=0
