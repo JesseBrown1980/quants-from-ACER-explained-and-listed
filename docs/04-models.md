@@ -1,6 +1,6 @@
 # GNNs, reverse gain, FNNs, and trained checkpoints
 
-The executable G3 consumer and reverse-gain gate are recovered in [`asolaria-score.mjs`](../asolaria-score.mjs); its source lineage, PID, service wiring, and current live limits are documented in [reverse-gain recovery](10-reverse-gain-recovery.md).
+The BigPickle ensemble consumer and threshold gate are recovered in [`asolaria-score.mjs`](../asolaria-score.mjs). The internal G3 reverse-gain plane and its JL metadata quantizer are recovered separately in [`planes/gnn-reverse-gain.mjs`](../planes/gnn-reverse-gain.mjs) and [`gnn-quant.mjs`](../gnn-quant.mjs); source lineage, local bus wiring, and runtime limits are documented in [reverse-gain recovery](10-reverse-gain-recovery.md).
 
 Current runtime status: the separate host8 GNN dispatch bridge’s 2026-12-01 read-only HBP status reported `gnn_ready=0`,
 no ingested frame, and no score; parity was unproven and the legacy Node bridge was not retired. This snapshot does not
@@ -33,7 +33,7 @@ The scorer advertises composite weights L0 .30, L4 .15, G1 .10, G2 .10, G3 .10, 
 
 For entropy signal `H=−Σp_b log₂ p_b`, the code bins bytes by `b mod 12` and returns `H/log₂(12)`. For the deterministic reverse-gain gate, `reverseRisk=1−score`; promotion requires score ≥ .72 and risk ≤ .28. Those two conditions are algebraically equivalent at the stated precision. This scorer gate is distinct from learned G3 reverse-gain inference.
 
-G1/G2/G3 are imported lazily by the quant bus and are opt-in. G3 emits a `gnn_reverse_quant` digest of its sign/score/glyph result. The 47D deep-wave reverse-gain variant is documented separately; private adversary config and identifiers stay out of this public guide.
+G1/G2/G3 are imported lazily by the quant bus and are opt-in. G3 emits a `gnn_reverse_quant` digest of its sign/score/glyph result. Its scorer is deterministic JL metadata magnitude with a sign flip for configured mask glyphs; it is an internal plane, not a trained checkpoint. Private adversary glyph values stay outside this public guide and are supplied by the authorized runtime configuration.
 
 ## Trained checkpoint inventory
 

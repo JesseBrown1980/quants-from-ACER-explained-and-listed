@@ -25,6 +25,7 @@ PIDREG|name=gnn-edge-mining|pid=9ea9b7fe220b81ce|hilbert=1044|layer=supervisor|s
 PIDREG|name=gnn-forward-genius|pid=0180da648922edb6|hilbert=1045|layer=supervisor|status=CANONICAL|registration=sup-gnn-forward-genius-0180da648922edb6.hbp
 PIDREG|name=gnn-reverse-gain|pid=04f694deccace339|hilbert=1046|layer=supervisor|status=CANONICAL|registration=sup-gnn-reverse-gain-04f694deccace339.hbp
 IMPLEMENTATION|name=reverse-gain-score-gate|pid=04f694deccace339|source=asolaria-score.mjs|lineage=JesseBrown1980/bigpickle-rebuild/src/asolaria-score.mjs|calls=4792/infer+4793/infer+4949/api/gnn/score|status=EXECUTABLE_CLIENT_SOURCE|live_score_receipt=0
+IMPLEMENTATION|name=gnn-reverse-gain-plane|pid=04f694deccace339|source=planes/gnn-reverse-gain.mjs|quant=gnn-quant.mjs|lineage=C:/asolaria-acer/packages/revolver-10k/src/planes/gnn-reverse-gain.mjs|integration=quant-bus:_enrichGnnTrioSync|status=RECOVERED_EXECUTABLE_LOCAL|mask_glyph_config=caller_supplied|live_receipt=0
 PIDREG|name=omniquant_engine_4_quants_fused|pid=1e5636d312526153|hilbert=1109|layer=supervisor|status=CANONICAL|registration=sup-omniquant_engine_4_quants_fused-1e5636d312526153.hbp
 PIDREG|name=omniquant_engine_deeper_4_substructures|pid=e9f43f42e5536548|hilbert=1110|layer=supervisor|status=CANONICAL|registration=sup-omniquant_engine_deeper_4_substructures-e9f43f42e5536548.hbp
 PIDREG|name=triple_quant_3d_spherical|pid=2f9e6dc805e54174|hilbert=1193|layer=supervisor|status=CANONICAL|registration=sup-triple_quant_3d_spherical-2f9e6dc805e54174.hbp

@@ -1,52 +1,42 @@
-# Reverse-gain GNN recovery and executable integrations
+# Reverse-gain GNN recovery and integration
 
-This recovery reconnects the registered G3 identity to its executable scorer integration and current inference-service inventory. It keeps four records distinct: PID registration, executable local integration, process visibility, and an inference receipt. The recovered source is the public BigPickle ensemble caller and gate; it is not the missing internal G3 plane implementation.
+This recovery contains the internal G3 reverse-gain plane, its local quantization dependency, and the separate BigPickle ensemble client. It keeps four evidence layers distinct: PID registration, executable implementation, service/process visibility, and inference receipts.
 
 ## Registered identity and source lineage
 
-The PID office's District B registration records identify `gnn-reverse-gain` as canonical PID `04f694deccace339`, Hilbert 1046. The record describes it as the third GNN supervisor in the G1 edge-mining / G2 forward-genius / G3 reverse-gain sequence. Its registration source points to the G3 heartbeat ledger. The PID registration and District B index are the identity authority; the public scorer below is an integration implementation, not the source of that identity.
+The PID Registration Office records `gnn-reverse-gain` as canonical PID `04f694deccace339`, Hilbert 1046, in the G1 edge-mining / G2 forward-genius / G3 reverse-gain sequence. The internal executable source was located manually at `C:/asolaria-acer/packages/revolver-10k/src/planes/gnn-reverse-gain.mjs`. Its bus integration is in `src/quant-bus.mjs`, where G3 contributes a digest of sign, score, and glyph to `gnn_reverse_quant`. BigPickle is a reflection of this local runtime: its scorer is an ensemble consumer, not the source of the G3 plane.
 
-The trained-model repository documents G3 as an in-process fabric plane and explicitly excludes its standalone source from that repository. BigPickle's tracked `src/asolaria-score.mjs` provides the executable ensemble integration: it queries L0 at `:4792`, L4 at `:4793`, and fabric G1/G2/G3/G4 through `:4949/api/gnn/score`; it applies the G3 reverse-gain threshold to the composite score. The source integration has been restored as [`asolaria-score.mjs`](../asolaria-score.mjs), with its code provenance noted in the file header.
+The recovered G3 imports `quantMetadata` and `vectorFromEnvelope` from Revolver-10k's `omniquant.mjs`. The quantizer wraps `C:/HyperBEHCS/lib/hyperbehcs-core.cjs`. The public implementation here preserves the scoring calculation and bus event shape while separating the mask-glyph set into caller-supplied configuration. The source set contains person-identifying/adversary labels, so those literal values are not included in this public repository. Supply the authorized local set as `wire(bus, { maskGlyphs })` or `mineReverseGain(env, { maskGlyphs })`.
 
-This restores the executable consumer and the public G3 gate behavior. It does not claim that the full internal G3 fabric-plane implementation source or private 47D configuration was recovered into this repository. The PII-bearing 47D example/configuration remains excluded; its generic algorithmic family must not be confused with the G3 in-process signal.
+## G3 implementation
 
-## Executable behavior
+[`planes/gnn-reverse-gain.mjs`](../planes/gnn-reverse-gain.mjs) computes a deterministic JL magnitude from the eight numeric tuple fields, assigns negative sign to glyphs in the injected mask set and positive sign otherwise, returns `{ score, mask_flipped, sign, glyph, jl_distance }`, and optionally wires the handler onto a compatible local bus. State counters retain the source plane's scored/sign distribution behavior.
 
-`score(pid, content, options)` hashes the PID and content into two six-feature vectors and a three-value edge feature, then queries the configured inference services. It records which results actually arrived. L0, L4, G1, G2, G3, Shannon, and the SHA baseline use their documented weights, normalized over available numeric signals. If remote services do not answer, Shannon and the digest baseline still produce a deterministic fallback score; `provenance` makes that boundary visible.
+[`gnn-quant.mjs`](../gnn-quant.mjs) is the minimal local port of HyperBEHCS's `johnsonLindenstrauss` implementation and the Revolver-10k envelope vector ordering. It uses the same normalized 8-field vector, `revolver-10k` seed, sparse Achlioptas weights, target dimension, and rounding. It exposes only the JL mode needed by G3.
 
-The exported `reverseGain(score)` gate requires a finite score in `[0, 1]`. It computes `reverseRisk = 1 - score`; promotion requires score at least `0.72` and reverse risk at most `0.28`. Since those cutoffs are complementary, they express the same threshold. The result labels the candidate `FORWARD_GNN_MARK_GENIUS` or `REVERSE_GAIN_MARK_MISTAKE`. A score/gate result is an observation, not a runtime authorization.
+This is executable in-process system code, but it is not a trained neural checkpoint. Its name and lineage remain G3 reverse-gain plane; the scoring primitive is deterministic JL metadata magnitude plus a mask-glyph sign rule.
 
-Example invocation from the repository root:
+## BigPickle ensemble client and gate
 
-```js
-import { score } from './asolaria-score.mjs';
+[`asolaria-score.mjs`](../asolaria-score.mjs) remains the separate ensemble consumer. It builds hash features, calls L0/L4 and the fabric GNN score route, combines returned signals with Shannon and SHA baseline signals, then applies the forward/reverse threshold gate. These service calls do not invoke the internal `mineReverseGain` function. The recovered G3 plane can be wired directly to a local bus with its mask configuration, while the ensemble client is opt-in and independently configurable.
 
-const result = await score('04f694deccace339', 'bounded candidate text');
-console.log(result.provenance, result.signals.g3, result.mark);
-```
+## Live integration evidence
 
-The call is opt-in: importing the module starts no server and makes no requests. Calling `score` makes bounded HTTP requests to the configured local service ports. Options can override service host/port and timeouts; `skipL0`, `skipL4`, and `skipFabricGNN` suppress those calls.
+The host8 task-manager feed reported the L0 service on `:4792` and L4 service on `:4793` as `RUNNING`. Those are service-manager observations; no inference call was fired in this recovery. The BigPickle client's `/api/gnn/score` route is present in source, but no live score receipt was obtained. Earlier read-route inspection showed `/api/gnn/topN` and not `/api/gnn/score`. Process visibility, route presence, G3 source execution, and an inference receipt therefore remain separate claims.
 
-## Live service integration evidence
+## Related gaps identified
 
-The read-only host8 task-manager feed on 2026-12-02 reported `gnn-oracle` on port `4792` and `gnn-gsl` on `4793` as `RUNNING`; the dashboard on `4949` and host8 read server on `5088` were also `RUNNING`. These are process/service-manager observations. No inference request was fired as part of this recovery, so there is no new live score receipt.
+- Public G3 mask behavior is configurable, but the authorized local mask-glyph values are intentionally not shipped here.
+- The target repository does not include the Revolver-10k `quant-bus`; callers must use `wire(bus, config)` with a compatible bus or invoke `mineReverseGain` directly.
+- BigPickle's ensemble adapter still depends on live `:4792`, `:4793`, and `:4949/api/gnn/score` response contracts. Its existence is not proof that those routes return a score.
+- No G3 runtime receipt was generated, and no model-training claim is made for G3.
 
-The host8 GNN bridge reports its own `gnn_ready=0`, no ingested frame, and no score in the earlier 2026-12-01 snapshot. That bridge is a separate integration surface from the L0/L4 service processes. Also, the exposed fabric read route lists `/api/gnn/topN`; the scorer's `/api/gnn/score` call contract is source-inspected, but its live route response was not verified in this pass. The repository now contains the runnable caller; the live G3 endpoint is still awaiting an inference receipt.
+## Provenance and verification
 
-## Integration and authority boundaries
-
-| Layer | Identity / location | What is present | What that establishes |
-|---|---|---|---|
-| Registered G3 entity | PID `04f694deccace339`, Hilbert 1046 | Canonical office registration and heartbeat ledger | System identity and supervisor lineage |
-| G3 consumer/gate | `asolaria-score.mjs` | Executable G1–G4 + L0/L4 integration and reverse-gain threshold gate | Runnable client-side integration logic |
-| L0/L4 model files | `models/*.pt`, `data/checkpoints.hbp` | Trained checkpoint bytes and hashes | Checkpoint artifacts and provenance |
-| L0/L4 services | `:4792`, `:4793` | Reported RUNNING by host8 task manager | Service processes are visible; not proof of a successful request |
-| Fabric G3 endpoint | `:4949/api/gnn/score` | Caller present in recovered source | Endpoint response and G3 score remain unverified until called and receipted |
-| Private 47D examples | Earlier deep-wave scripts/configs | Not copied into this public repo | Sensitive per-person inputs remain outside this publication |
-
-## Source pointers
-
-- `data/tuple-engines.hbp`: PID/Hilbert entries for the G3, G1/G2 supervisors, GNN owner-prof, and the live host8 descriptor surface.
-- `docs/04-models.md`: distinction between trained L0/L4 checkpoints and in-process G1/G2/G3/GLSM signals.
-- `docs/SOURCES.md`: BigPickle scorer lineage and PID office sources.
-- Public source lineage: `JesseBrown1980/bigpickle-rebuild/src/asolaria-score.mjs`.
+- G3 source: `C:/asolaria-acer/packages/revolver-10k/src/planes/gnn-reverse-gain.mjs`.
+- Runtime wire: `C:/asolaria-acer/packages/revolver-10k/src/quant-bus.mjs`, `_enrichGnnTrioSync`.
+- Envelope adapter: `C:/asolaria-acer/packages/revolver-10k/src/omniquant.mjs`.
+- JL engine: `C:/HyperBEHCS/lib/hyperbehcs-core.cjs`, `johnsonLindenstrauss`.
+- BigPickle consumer lineage: `JesseBrown1980/bigpickle-rebuild/src/asolaria-score.mjs`.
+- The quantizer is a compact source-derived port; parity against the original runtime was not executed in this recovery.
+- No test or live inference command was run.
