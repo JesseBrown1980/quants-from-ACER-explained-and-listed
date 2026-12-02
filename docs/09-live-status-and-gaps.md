@@ -4,6 +4,8 @@ This note separates the live fabric readout from the repository’s implementati
 
 ## What the live read surface reported
 
+The separate read-only host8 task-manager feed was checked again on 2026-12-02: services `gnn-oracle` (:4792), `gnn-gsl` (:4793), dashboard (:4949), and host8 (:5088) were each reported `RUNNING`. That measures process visibility only. No scorer request was fired here, so this is not an inference receipt. The scorer implementation and distinct endpoint caveat are in [reverse-gain recovery](10-reverse-gain-recovery.md).
+
 On 2026-12-01 the host8 HBP feed identified a Rust standard-library host at `0.2.0-phase3-scaffold` and a `gnn-dispatch-bridge` room. Its status row reported `gnn_ready=0`, `gnn_frame_ingested=0`, `gnn_score_q=0`, `omnidispatch_routed=0`, and `os_process_spawn=0`. Its parity gate reported `parity_proven=0`; the legacy Node GNN bridge was still marked `node_retired=0`. The read-only feed measures a reachable host surface and its present gate state. It does not show a live GNN inference in that host.
 
 The five converter descriptors were read at `/fischer-converters.hbp`: `fischer-score-gate` and `stub-room-call` were `EXISTS-WIRE`; `behcs-translate`, `hookwall-classify`, and `gnn-edge-score` were `GATED`. Every descriptor reported `fire=0` and `process_launch=0`. This is a descriptor inventory, not an execution receipt.

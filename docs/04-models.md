@@ -1,5 +1,7 @@
 # GNNs, reverse gain, FNNs, and trained checkpoints
 
+The executable G3 consumer and reverse-gain gate are recovered in [`asolaria-score.mjs`](../asolaria-score.mjs); its source lineage, PID, service wiring, and current live limits are documented in [reverse-gain recovery](10-reverse-gain-recovery.md).
+
 Current runtime status: the separate host8 GNN dispatch bridge’s 2026-12-01 read-only HBP status reported `gnn_ready=0`,
 no ingested frame, and no score; parity was unproven and the legacy Node bridge was not retired. This snapshot does not
 erase the nine included checkpoints or historical service documentation; this host8 surface did not demonstrate live

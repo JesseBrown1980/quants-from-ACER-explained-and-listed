@@ -19,8 +19,8 @@ The system composes **representation → local quant views → addressing → ob
 | [Tuple-compatible MCP/plane engines](docs/08-mcp-engines.md) | BPI/HBP tuple consumers, producers, and tool-engine boundaries |
 | [Live status and remaining gaps](docs/09-live-status-and-gaps.md) | Current HBP host8 readout, publication state, and specific evidence gaps |
 | [Tuple-engine registry](data/tuple-engines.hbp) | Compact engine, tuple, MCP surface, and authority map |
-| [Live status and remaining gaps](docs/09-live-status-and-gaps.md) | Current HBP host8 readout, publication state, and specific evidence gaps |
-| [Tuple-engine registry](data/tuple-engines.hbp) | Compact engine, tuple, MCP surface, and authority map |
+| [Reverse-gain recovery and integrations](docs/10-reverse-gain-recovery.md) | G3 executable adapter, service wiring, PID lineage, and live process evidence |
+| [Executable ensemble integration](asolaria-score.mjs) | L0/L4 plus fabric G1–G4 scorer adapter with G3 reverse-gain gate |
 | [`alphabet-1024.json`](alphabet-1024.json) | Included ordered 1,024-symbol glyph-to-ID codebook |
 | [`models/`](models/) | Included trained GNN/FNN checkpoint weights |
 
